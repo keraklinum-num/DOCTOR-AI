@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
+  <rect width="120" height="120" rx="20" fill="#ffffff00" />
+  <g stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(14,8)">
+    <!-- Head -->
+    <circle cx="40" cy="20" r="12" />
+    <!-- Ponytails -->
+    <path d="M24 8c-8 6-8 20 0 24" />
+    <path d="M72 8c8 6 8 20 0 24" />
+    <!-- Body (with skirt) -->
+    <path d="M28 36h32v10l-16 22-16-22v-10z" />
+    <!-- Arms -->
+    <path d="M16 44h56" />
+    <!-- Legs -->
+    <path d="M38 70v18" />
+    <path d="M50 70v18" />
+  </g>
+</svg>
+

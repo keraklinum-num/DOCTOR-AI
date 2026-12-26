@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
+  <rect width="120" height="120" rx="20" fill="#ffffff00" />
+  <g stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(14,8)">
+    <!-- Head -->
+    <circle cx="40" cy="20" r="12" />
+    <!-- Body -->
+    <rect x="28" y="36" width="24" height="28" rx="6" />
+    <!-- Arms -->
+    <path d="M16 44h56" />
+    <!-- Legs -->
+    <path d="M36 64v26" />
+    <path d="M52 64v26" />
+  </g>
+</svg>
